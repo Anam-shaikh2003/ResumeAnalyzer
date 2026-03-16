@@ -1,0 +1,42 @@
+.Logout{
+    position: fixed;
+    height: 100vh;
+    width: 100vw;
+    top: 0;
+    left: 0;
+    background-color: rgb(255, 255, 255,0.2);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.loginblock{
+    background-color: black;
+    padding: 20px;
+    width: 30%;
+    border-radius: 20px;
+    color: white;
+}
+.card{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.googlebtn{
+    padding: 20px;
+    background-color: white;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    width: 100%;
+    cursor: pointer;
+    border-radius: 30px;
+    font-size: 22px;
+    font-weight: 600;
+    gap: 10px;
+}
